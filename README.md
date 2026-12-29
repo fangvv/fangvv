@@ -27,6 +27,12 @@
   <em>Research code, academic collaboration, and open knowledge sharing.</em>
 </p>
 
+<p>
+  <a href="LICENSE">
+    <img src="https://img.shields.io/badge/License-MITNC--1.1-red.svg" alt="License: MITNC-1.1" />
+  </a>
+</p>
+
 </div>
 
 ---
